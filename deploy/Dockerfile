@@ -5,7 +5,7 @@
 # Both platforms build natively on the build machine, without emulation: the web build is wasm, and the server
 # cross-compiles. Loading both into Docker takes its containerd image store (the default in Docker Desktop and in
 # Docker Engine 29 and later).
-FROM --platform=$BUILDPLATFORM golang:1.27.3 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.4 AS build
 WORKDIR /src
 COPY . .
 # The same for every platform, so buildx runs it once.
